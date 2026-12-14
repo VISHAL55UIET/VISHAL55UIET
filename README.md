@@ -15,7 +15,7 @@
 ### 🧑‍💻 About Me
 - 🔭 Building resilient backend architectures with **Java, Spring Boot, Kafka, PostgreSQL & Redis**
 - 🛠️ Active **Open Source Contributor** in the Java & AI ecosystem (`spring-projects/spring-ai`, `Stirling-Tools/Stirling-PDF`, `codecentric/spring-boot-admin`)
-- 🏆 **2,500+ DSA Problems Solved** — Codeforces Specialist (`1530`) • CodeChef 4★ (`1702`) • LeetCode (`1840+`)
+- 🏆 **2,000+ DSA Problems Solved** — Codeforces Specialist (`1530`) • CodeChef 4★ (`1702`) • LeetCode (`1840+`)
 - 🎓 Final-Year B.Tech CSE Undergraduate (`2023–2027`)
 
 ---
